@@ -1,0 +1,35 @@
+# Rust / Cargo build outputs
+target/
+*.exe
+*.msi
+
+# Node.js
+node_modules/
+
+# Logs & local runtime config
+*.log
+*.log.*
+connection.log
+selftest.log
+config.json
+
+# Environment & secrets
+.env
+.env.*
+
+# Temporary / backup files
+*.tmp
+*.bak
+
+# IDE & editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini

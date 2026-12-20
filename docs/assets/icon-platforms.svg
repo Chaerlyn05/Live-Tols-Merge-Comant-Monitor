@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Gabungan platform">
+  <rect x="1" y="1" width="34" height="34" rx="9" fill="#131823" stroke="#2c364b" stroke-width="1.5" />
+  <rect x="14" y="9" width="14" height="11" rx="4" fill="#ff4d5e" fill-opacity="0.22" stroke="#ff4d5e" stroke-width="1.9" />
+  <rect x="8" y="15" width="14" height="11" rx="4" fill="#131823" stroke="#25f4ee" stroke-width="1.9" />
+  <circle cx="13" cy="20.5" r="1.4" fill="#25f4ee" />
+  <circle cx="17" cy="20.5" r="1.4" fill="#25f4ee" />
+</svg>

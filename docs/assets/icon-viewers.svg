@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Panel penonton">
+  <rect x="1" y="1" width="34" height="34" rx="9" fill="#131823" stroke="#2c364b" stroke-width="1.5" />
+  <circle cx="14" cy="14" r="3.6" fill="#25f4ee" fill-opacity="0.22" stroke="#25f4ee" stroke-width="1.8" />
+  <path d="M8.5 25.5c.8-3.5 2.9-5.3 5.5-5.3s4.7 1.8 5.5 5.3" fill="none" stroke="#25f4ee" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M22.5 14h6M22.5 19h6M22.5 24h4" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" />
+</svg>
